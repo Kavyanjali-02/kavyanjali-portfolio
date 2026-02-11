@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kavyanjali M | UI/UX Designer</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>
+body{
+    margin:0;
+    font-family:'Poppins',sans-serif;
+    background:#f8f9fc;
+    color:#333;
+}
+header{
+    background:#111827;
+    color:white;
+    padding:60px 20px;
+    text-align:center;
+}
+header h1{
+    font-size:40px;
+    margin-bottom:10px;
+}
+header p{
+    font-size:18px;
+    opacity:0.8;
+}
+section{
+    padding:60px 10%;
+}
+h2{
+    color:#111827;
+    margin-bottom:20px;
+    border-left:5px solid #4f46e5;
+    padding-left:10px;
+}
+.card{
+    background:white;
+    padding:20px;
+    margin:15px 0;
+    border-radius:10px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.05);
+}
+.skills span{
+    display:inline-block;
+    background:#4f46e5;
+    color:white;
+    padding:8px 15px;
+    border-radius:20px;
+    margin:5px;
+    font-size:14px;
+}
+footer{
+    text-align:center;
+    padding:20px;
+    background:#111827;
+    color:white;
+}
+a{
+    color:#4f46e5;
+    text-decoration:none;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Kavyanjali M</h1>
+    <p>UI/UX Designer | Web Developer | B.E CSE</p>
+    <p>📧 kavyanjalimuthukumar@gmail.com | 📱 +91 9150650617</p>
+</header>
+
+<section>
+    <h2>About Me</h2>
+    <div class="card">
+        Dedicated Computer Science Engineering student with strong coding skills and passion for UI/UX design. 
+        Career-minded and enthusiastic about building user-centered digital experiences.
+    </div>
+</section>
+
+<section>
+    <h2>Education</h2>
+    <div class="card">
+        <strong>B.E Computer Science Engineering</strong><br>
+        Panimalar Engineering College (2022–2026)
+    </div>
+</section>
+
+<section>
+    <h2>Experience</h2>
+    <div class="card">
+        <strong>VLOG Innovations LLP – Web Development Intern (2025)</strong>
+        <p>Worked on Student Registration Form, Vulnerable PHP Test Site UI, Human Voting System and Train Booking App prototype.</p>
+    </div>
+    <div class="card">
+        <strong>Java Full Stack Trainee</strong>
+        <p>Hands-on experience in Core Java, JDBC, Servlets, JSP, Spring, HTML, CSS, JavaScript and SQL.</p>
+    </div>
+</section>
+
+<section>
+    <h2>Projects</h2>
+    <div class="card">
+        <strong>Customer Relationship Management (CRM)</strong>
+        <p>Java-based CRM with JDBC integration and JavaFX UI.</p>
+    </div>
+    <div class="card">
+        <strong>Blood Bridge (AWS Cloud Project)</strong>
+        <p>Cloud-based system connecting donors and recipients using AWS EC2, S3, DynamoDB.</p>
+    </div>
+    <div class="card">
+        <strong>Human Election Voting System</strong>
+        <p>HTML, CSS, JavaScript based voting platform.</p>
+    </div>
+</section>
+
+<section>
+    <h2>Skills</h2>
+    <div class="skills">
+        <span>Java</span>
+        <span>HTML</span>
+        <span>CSS</span>
+        <span>JavaScript</span>
+        <span>MySQL</span>
+        <span>UI/UX</span>
+        <span>Figma</span>
+    </div>
+</section>
+
+<section>
+    <h2>Certifications</h2>
+    <div class="card">
+        Figma Training – Infosys Springboard<br>
+        AWS Cloud Foundations<br>
+        NLP & Text Mining – Simplilearn<br>
+        Java Foundations – Oracle
+    </div>
+</section>
+
+<footer>
+    © 2026 Kavyanjali M | Designed with ❤
+</footer>
+
+</body>
+</html>
